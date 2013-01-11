@@ -1,7 +1,33 @@
 
+This engine connects Tank and 3D studio Max. Tank will appear as a floating menu bar and
+will place itself in down the bottom of the UI layout at startup.
+
 <center>
-![Shotgun](images/coming_soon.png) 
+![Engine](images/3dsmax_engine.png) 
 </center>
 
+In order to use Tank with 3dsmax, you need to have the **3dsmax blur python extensions** installed.
+You can find them here: http://code.google.com/p/blur-dev/wiki/Py3dsMax. The Tank Engine currently 
+supports version 2012 of 3dsmax.
 
+
+### SSL Python Heap Walk Bug
+
+If Python is running slowly in 3dsmax or if you notice a pause when 3dsmax starts, this is likely
+to be because of a bug in the SSL libraries that ship with python. This bug only affects 
+applications which have a significant memory footprint and is therefore not noticable most of 
+the time. However, with something like 3dsmax it may be a problem. 
+
+The solution is to replace the python ssl library with a patched version that contains an 
+upgraded version of the ssl backend library. You can find the `_ssl.pyd` file here:
+
+<center>
+![Engine](images/ssl.png) 
+</center>
+
+And here is a replacement file to use for Python 2.6: <a href='./_ssl.pyd'>_ssl.pyd</a>
+
+  
+
+    
  
