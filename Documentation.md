@@ -27,7 +27,9 @@ upgraded version of the ssl backend library. You can find the `_ssl.pyd` file he
 
 And here is a replacement file to use for Python 2.6: <a href='./_ssl.pyd'>_ssl.pyd</a>
 
-  
+Make sure to make a backup copy of your existing file before making any changes to your system!
+
+
 
     
  
