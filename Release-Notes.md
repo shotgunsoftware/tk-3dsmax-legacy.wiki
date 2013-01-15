@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+New engine and menu based on the Blur Python library
+
+*Details:*
+The engine has been altered to work with PyQt and the Blur Python plugin for 3dsmax.
+It features a new menu widget that allows for quick access to Tank apps.
+
 
 # v0.1.0
 Initial release to the App Store.
+
+
