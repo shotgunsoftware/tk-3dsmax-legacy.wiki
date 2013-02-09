@@ -1,4 +1,3 @@
-
 This engine connects Tank and 3D studio Max. Tank will appear as a floating menu bar and
 will place itself in down the bottom of the UI layout at startup.
 
@@ -8,7 +7,7 @@ will place itself in down the bottom of the UI layout at startup.
 
 In order to use Tank with 3dsmax, you need to have the **3dsmax blur python extensions** installed.
 You can find them here: http://code.google.com/p/blur-dev/wiki/Py3dsMax. The Tank Engine currently 
-supports version 2012 of 3dsmax.
+supports versions 2012 and 2011 of 3dsmax.
 
 
 ### SSL Python Heap Walk Bug
