@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.6
+Updated engine so that the new Publish, Snapshot and Work-files multi-apps work correctly inside 3ds Max
+
 # v0.2.5
 Improvements to QT stylesheet.
 
@@ -28,7 +31,6 @@ It features a new menu widget that allows for quick access to Tank apps.
 
 # v0.1.0
 Initial release to the App Store.
-
 
 
 
