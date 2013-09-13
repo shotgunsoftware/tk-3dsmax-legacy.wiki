@@ -4,8 +4,11 @@ This engine connects Shotgun Pipeline Toolkit (Sgtk) and 3D studio Max. Shotgun 
 ![Engine](images/3dsmax_engine.png) 
 </center>
 
-In order to use the Shotgun Toolkit with 3ds Max, you need to have the **3dsmax blur python extensions** installed. You can find them here: http://code.google.com/p/blur-dev/wiki/Py3dsMax. The Engine currently supports versions 2012 and 2011 of 3ds Max.
+In order to use the Shotgun Toolkit with 3ds Max, you need to have the **3ds Max Blur Python Extensions** installed. You can find them here: http://code.google.com/p/blur-dev/wiki/Py3dsMax. The Engine currently supports versions 2012 and 2011 of 3ds Max.
 
+**Warning!**: The Toolkit/3ds Max engine is not compatible with the most recent release of Blur Py3dsMax.  Please *do not* use BlurOffline_python27_2013-02-12_install_13312_64 until we have a chance to release an update.
+
+We currently QA the engine against BlurOffline_python26_2013-01-28_install_13200_64.
 
 ### SSL Python Heap Walk Bug
 
