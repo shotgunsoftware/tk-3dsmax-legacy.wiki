@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.10
+Improvements to the Toolkit dialog & widget management
+
+*Details:*
+* Dialogs created with show_modal & show_dialog are now released correctly when closed.
+* Updated to require core v0.14.23
+
 # v0.2.9
 Updated Engine Icon.
 
@@ -40,6 +47,8 @@ It features a new menu widget that allows for quick access to Tank apps.
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
