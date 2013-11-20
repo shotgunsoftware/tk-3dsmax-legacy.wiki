@@ -14,6 +14,8 @@ Whilst the latest version of the **tk-3dsmax** engine does now work with this ve
 
 We currently QA the engine against BlurOffline_python26_2013-01-28_install_13200_64.
 
+Note that the SSL heap walk bug mentioned below was fixed in Python 2.7.4.  To avoid seeing ssl hangs when first connecting to Shotgun, please use at least this version of Python 2.7.
+
 ### SSL Python Heap Walk Bug
 
 If Python is running slowly in 3ds Max or if you notice a pause when 3ds Max starts, this is likely
