@@ -1,39 +1,47 @@
-This engine connects Shotgun Pipeline Toolkit (Sgtk) and 3D studio Max. Shotgun will appear as a floating menu bar and will place itself in down the bottom of the UI layout at startup.
+This engine connects Shotgun Pipeline Toolkit (Sgtk) and Autodesk 3ds Max. Shotgun will appear as a floating menu bar and will place itself in down the bottom of the UI layout at startup.
 
 <center>
 ![Engine](images/3dsmax_engine.png) 
 </center>
 
-In order to use the Shotgun Toolkit with 3ds Max, you need to have the **3ds Max Blur Python Extensions** installed. You can find them here: http://code.google.com/p/blur-dev/wiki/Py3dsMax. The Engine currently supports versions 2012 and 2011 of 3ds Max.  
+## Supported Versions
 
-## Python 2.7 & 3ds Max 2013
+The Engine currently supports versions 2011, 2012 & 2014* of 3ds Max.  These are also the versions officially supported by Blur (see below).
 
-There is also a beta version of Blur Python Library available that works with Python 2.7 and 3ds Max up to and including version 2013 (BlurOffline_python27_2013-02-12_install_13312_64).
+_**(\*) Note: The engine currently supports 2014 when using the Blur Python extensions but does not yet work with the native Python included in 3ds Max as part of the 2014 service pack due to a number of issues that we are working with Autodesk to resolve.**_
 
-Whilst the latest version of the **tk-3dsmax** engine does now work with this version, please be aware that it hasn't been thoroughly QA'd and there may be some instability when using this version.  As usual, please report any problems to toolkitsupport@shotgunsoftware.com.
+## Blur Python Extensions
 
-We currently QA the engine against BlurOffline_python26_2013-01-28_install_13200_64.
+In order to use the Shotgun Toolkit with 3ds Max, you need to have the **3ds Max Blur Python Extensions** installed. 
+- Information about the Blur 3ds Max Python extensions can be found here: http://code.google.com/p/blur-dev/wiki/Py3dsMax.
+- The latest downloads can be found on their Sourceforge site: http://sourceforge.net/projects/blur-dev
 
-Note that the SSL heap walk bug mentioned below was fixed in Python 2.7.4.  To avoid seeing ssl hangs when first connecting to Shotgun, please use at least this version of Python 2.7.
+We currently use [BlurOffline_python27_2014-03-20_install_16281_64.exe](http://sourceforge.net/projects/blur-dev/files/BlurOffline_python27_2014-03-20_install_16281_64.exe/download) to test the engine with versions 2011, 2012 & 2014.
 
-### SSL Python Heap Walk Bug
+## 3ds Max 2013
+
+There is a beta version of the Blur Python Library available that works with 3ds Max 2013 and Python 2.7 (**BlurOffline_python27_2013-02-12_install_13312_64**) although it is not officially supported by Blur and 2013 support has been dropped from more recent releases.
+
+Whilst the the **tk-3dsmax** engine does run with this version, please be aware that it hasn't been thoroughly QA'd and there may be some instability when using this version.  As usual, please report any problems to toolkitsupport@shotgunsoftware.com.
+
+### Slow startup and the SSL Python Heap Walk Bug
 
 If Python is running slowly in 3ds Max or if you notice a pause when 3ds Max starts, this is likely
-to be because of a bug in the SSL libraries that ship with python. This bug only affects 
-applications which have a significant memory footprint and is therefore not noticable most of 
-the time. However, with something like 3ds Max it may be a problem. 
+to be because of a bug in the SSL libraries that ship with Python up to version 2.7.3 (it is fixed in version 2.7.4). This bug only affects applications which have a significant memory footprint and is therefore not noticeable most of the time. However, with something like 3ds Max it may be a problem. 
 
 The solution is to replace the python ssl library with a patched version that contains an 
-upgraded version of the ssl backend library. You can find the `_ssl.pyd` file here:
+upgraded version of the ssl backend library. You can find the `_ssl.pyd` file in your Python installation here:
 
 <center>
 ![Engine](images/ssl.png) 
 </center>
 
-And here is a replacement file to use for Python 2.6: <a href='./_ssl.pyd'>_ssl.pyd</a>
+Backup the original file (rename it to something like `_ssl.pyd_orig`) and then copy the following patched version in to that directory:
 
-Make sure to make a backup copy of your existing file before making any changes to your system!
+- The replacement file to use for **Python 2.6** is: <a href='./ssl_patch/python26/_ssl.pyd'>Python26/DLLs/_ssl.pyd</a>
+- The replacement file to use for **Python 2.7** is: <a href='./ssl_patch/python27/_ssl.pyd'>Python27/DLLs/_ssl.pyd</a>
 
+Make sure you choose the correct one for your version of Python otherwise it will crash!
 
 
     
