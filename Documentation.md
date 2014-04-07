@@ -25,7 +25,7 @@ There is a beta version of the Blur Python Library available that works with 3ds
 
 Whilst the the **tk-3dsmax** engine does run with this version, please be aware that it hasn't been thoroughly QA'd and there may be some instability when using this version.  As usual, please report any problems to toolkitsupport@shotgunsoftware.com.
 
-### Slow startup and the SSL Python Heap Walk Bug
+## Slow startup and the SSL Python Heap Walk Bug
 
 If Python is running slowly in 3ds Max or if you notice a pause when 3ds Max starts, this is likely
 to be because of a bug in the SSL libraries that ship with Python up to version 2.7.3 (it is fixed in version 2.7.4). This bug only affects applications which have a significant memory footprint and is therefore not noticeable most of the time. However, with something like 3ds Max it may be a problem. 
