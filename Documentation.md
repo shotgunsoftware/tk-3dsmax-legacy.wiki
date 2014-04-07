@@ -8,11 +8,12 @@ This engine connects Shotgun Pipeline Toolkit (Sgtk) and Autodesk 3ds Max. Shotg
 
 The Engine currently supports versions 2011, 2012 & 2014* of 3ds Max.  These are also the versions officially supported by Blur (see below).
 
-_**(\*) Note: The engine currently supports 2014 when using the Blur Python extensions but does not yet work with the native Python included in 3ds Max as part of the 2014 service pack due to a number of issues that we are working with Autodesk to resolve.**_
+_**(\*) Note: The engine currently supports 2014 when using the Blur Python extensions but does not yet work with the native Python included in 3ds Max as part of the 2014 Extension due to a number of issues that we are working with Autodesk to resolve.**_
 
 ## Blur Python Extensions
 
-In order to use the Shotgun Toolkit with 3ds Max, you need to have the **3ds Max Blur Python Extensions** installed. 
+In order to use the Shotgun Toolkit with 3ds Max, you need to have the **3ds Max Blur Python Extensions** installed.
+
 - Information about the Blur 3ds Max Python extensions can be found here: http://code.google.com/p/blur-dev/wiki/Py3dsMax.
 - The latest downloads can be found on their Sourceforge site: http://sourceforge.net/projects/blur-dev
 
