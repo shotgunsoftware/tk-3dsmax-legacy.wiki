@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.0
+Updated visual style to better match Maya.
+
+*Details:*
+This change affects the visual appearance of all apps running in the engine, making their visual appearance much more consistent with the look and feel that you would get inside Maya. Please note that after this upgrade, app UIs will look slightly different.
+
 # v0.2.14
 Updated to support 3dsMax 2014
 
@@ -63,6 +69,8 @@ It features a new menu widget that allows for quick access to Tank apps.
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
