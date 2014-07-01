@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.1
+Fixed a bug with the new dark style which was causing engine restarts (for example via the file manager) to get slower and slower over time.
+
 # v0.3.0
 Updated visual style to better match Maya.
 
@@ -69,6 +72,8 @@ It features a new menu widget that allows for quick access to Tank apps.
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
