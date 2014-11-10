@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.4
+Fix 3ds Max when merging objects
+
+*Details:*
+
+Fixes crashing issues relating to qt dialogs and max modal.
+
+
 # v0.3.3
 Updated engine icon.
 
@@ -83,6 +91,8 @@ It features a new menu widget that allows for quick access to Tank apps.
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
