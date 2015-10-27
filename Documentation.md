@@ -21,7 +21,7 @@ We currently use [BlurOffline_python27_2014-03-20_install_16281_64.exe](http://s
 
 ### Known Blur Python Issue: Caddies.gup
 
-The most common problem reported related to Blur's 3ds Max Python integration is an error dialog reporting a problem with a "Caddies.gup" file that is part of the standard 3ds Max installation. This is a file that is, by default, patched by Blur's installer. If you come across this problem, the only way around it is to get back to a fresh 3ds Max installation and reinstall Blur's tools with that install option checked off.
+The most common problem reported related to Blur's 3ds Max Python extension is an error dialog on startup reporting a problem loading a "Caddies.gup" file that is part of the standard 3ds Max installation. This is a file that is, by default, patched by Blur's installer. If you come across this problem, the only way around it is to get back to a fresh 3ds Max installation and reinstall Blur's tools with that install option checked off.
 
 It would also be possible to repair an already-broken installation by replacing the following file (assuming a standard 3ds Max 2014 install location) with a copy from another 3ds Max install that has not had its Caddies.gup file patched by the Blur installer:
 
