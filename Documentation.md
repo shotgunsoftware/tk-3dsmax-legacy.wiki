@@ -12,7 +12,7 @@ _**(\*) Note: The engine currently supports 2014 when using the Blur Python exte
 
 ## Blur Python Extensions
 
-In order to use the Shotgun Toolkit with 3ds Max, you need to have the **3ds Max Blur Python Extensions** installed.
+In order to use the Shotgun Toolkit with 3ds Max versions prior to 2015, you need to have the **3ds Max Blur Python Extensions** installed.
 
 - Information about the Blur 3ds Max Python extensions can be found here: http://code.google.com/p/blur-dev/wiki/Py3dsMax.
 - The latest downloads can be found on their Sourceforge site: http://sourceforge.net/projects/blur-dev
