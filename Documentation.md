@@ -25,7 +25,7 @@ The most common problem reported related to Blur's 3ds Max Python integration is
 
 It would also be possible to repair an already-broken installation by replacing the following file (assuming a standard 3ds Max 2014 install location) with a copy from another 3ds Max install that has not had its Caddies.gup file patched by the Blur installer:
 
-`C:\Program Files\Autodesk\3ds Max 2014\stdplugs`
+`C:\Program Files\Autodesk\3ds Max 2014\stdplugs\Caddies.gup`
 
 ## 3ds Max 2013
 
