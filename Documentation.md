@@ -19,6 +19,8 @@ In order to use the Shotgun Toolkit with 3ds Max, you need to have the **3ds Max
 
 We currently use [BlurOffline_python27_2014-03-20_install_16281_64.exe](http://sourceforge.net/projects/blur-dev/files/BlurOffline_python27_2014-03-20_install_16281_64.exe/download) to test the engine with versions 2011, 2012 & 2014.
 
+While not thoroughly tested, newer versions of Blur's Python extensions have been successfully used with Shotgun Toolkit.
+
 ### Known Blur Python Issue: Caddies.gup
 
 The most common problem reported related to Blur's 3ds Max Python extension is an error dialog on startup reporting a problem loading a "Caddies.gup" file that is part of the standard 3ds Max installation. This is a file that is, by default, patched by Blur's installer. If you come across this problem, the only way around it is to get back to a fresh 3ds Max installation and reinstall Blur's tools with that install option checked off.
@@ -31,7 +33,7 @@ It would also be possible to repair an already-broken installation by replacing 
 
 There is a beta version of the Blur Python Library available that works with 3ds Max 2013 and Python 2.7 (**BlurOffline_python27_2013-02-12_install_13312_64**) although it is not officially supported by Blur and 2013 support has been dropped from more recent releases.
 
-Whilst the the **tk-3dsmax** engine does run with this version, please be aware that it hasn't been thoroughly QA'd and there may be some instability when using this version.  As usual, please report any problems to toolkitsupport@shotgunsoftware.com.
+While the **tk-3dsmax** engine does run with this version, please be aware that it hasn't been thoroughly QA'd and there may be some instability when using this version.  As usual, please report any problems to toolkitsupport@shotgunsoftware.com.
 
 ## Slow startup and the SSL Python Heap Walk Bug
 
